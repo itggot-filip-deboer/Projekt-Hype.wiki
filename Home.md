@@ -1,10 +1,10 @@
 # Planering
 
-- [ ] Startsida
+- [x] Startsida
       - [x] Video
-      - [ ] Om oss
+      - [x] Om oss
       - [x] Finare bakgrund
-- [ ] Screenshots
-- [ ] Navigation
-      - [ ] Fixed
-- [ ] Recensioner
+- [x] Screenshots
+- [x] Navigation
+      - [x] Fixed
+- [x] Recensioner
